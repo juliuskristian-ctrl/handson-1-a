@@ -1,0 +1,4 @@
+Nama 		: Julius Kristian
+NIM		: 2582010
+Email		: 2582010@unai.edu
+Mata Kuliah	: Pemrograman Berbasis Objek (SI)
